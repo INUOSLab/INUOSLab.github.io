@@ -34,7 +34,7 @@ author_profile: true
   - Joined in Dec. 2026. 
   - Notes: TBD.
 
-> <img src="http://inuoslab.github.io/assets/images/ujhan.png" alt="ujhan" width="100"/> Han, Uijin
+> <img src="http://inuoslab.github.io/assets/images/ujhan.jpg" alt="ujhan" width="100"/> Han, Uijin
   - Research interest: AI Agents, Coding Process Analysis, Activity Monitoring.
   - Joined in Dec. 2026. 
   - Notes: TBD.
